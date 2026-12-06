@@ -1,0 +1,127 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.36kB 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#2 ...
+
+#3 [auth] library/eclipse-temurin:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#4 [auth] library/maven:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#5 [internal] load metadata for docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#5 DONE 3.7s
+
+#2 [internal] load metadata for docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#2 DONE 3.7s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 76B 0.0s done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 4.36kB 0.0s done
+#7 DONE 0.0s
+
+#8 [stage-1 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#8 resolve docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7 0.0s done
+#8 DONE 0.1s
+
+#9 [build 1/7] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 resolve docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 resolve docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e 0.0s done
+#9 DONE 0.1s
+
+#10 [build 3/7] COPY pom.xml .
+#10 CACHED
+
+#11 [stage-1 5/6] COPY --from=build /app/data /app/data
+#11 CACHED
+
+#12 [build 4/7] COPY src ./src
+#12 CACHED
+
+#13 [build 7/7] RUN mvn -B package
+#13 CACHED
+
+#14 [stage-1 4/6] COPY --from=build /app/target/bondprecision.jar /app/bondprecision.jar
+#14 CACHED
+
+#15 [stage-1 2/6] WORKDIR /app
+#15 CACHED
+
+#16 [build 5/7] COPY tests ./tests
+#16 CACHED
+
+#17 [build 6/7] COPY data ./data
+#17 CACHED
+
+#18 [build 2/7] WORKDIR /app
+#18 CACHED
+
+#19 [stage-1 3/6] RUN useradd --system --uid 10001 bond && mkdir -p /app/out && chown bond /app/out
+#19 CACHED
+
+#20 [stage-1 6/6] COPY scripts/run-all.sh /app/run-all.sh
+#20 CACHED
+
+#21 exporting to image
+#21 exporting layers done
+#21 exporting manifest sha256:21af7ff590f8638add277cd249fc891f12172ac1cfeaedd5db423a6ead20d328 done
+#21 exporting config sha256:ffa9b4dc9f6e5c789db6d90ec7bdaecd8c37cb74a46d76e3c99aa3bbdbc30b13 done
+#21 exporting attestation manifest sha256:d08280d59bb8bb556e2b34fc5c6a882309ea4bc1ee3ad32694536af201e084fd 0.0s done
+#21 exporting manifest list sha256:cae4108793a7714c13eda217d5b47edb7741818adb7557b108c027073e705191 0.0s done
+#21 naming to docker.io/library/bondprecision:latest
+#21 naming to docker.io/library/bondprecision:latest done
+#21 unpacking to docker.io/library/bondprecision:latest 0.0s done
+#21 DONE 0.2s
+== 1/3 Sample pricing (data/bonds.csv x data/quotes.csv) ==
+BondPrecision | term sheets=8 quotes=10 holidays=3 | priced=10 rejected=0 | 91.6 ms (incl. writing)
+bond         settle     status             yield      clean/100    accrued/100    dirty/100    mod.dur    dQ% y+shock    dQ% y-shock
+CORP-710-29  2026-12-08 OK            0.07250000      99.675706       1.647514   101.323220     2.0285         0.9316        -0.9242
+CORP-710-29  2026-12-08 OK            0.07262509      99.650000       1.647514   101.297514     2.0283         0.9315        -0.9242
+GSEC-698-34  2026-12-08 OK            0.06710000     101.563346       2.481778   104.045124     5.7341         0.8835        -0.8788
+EURO-425-31  2026-12-08 OK            0.04885164      97.250000       0.094444    97.344444     4.3667              -              -
+NCD-815-28   2026-12-08 OK            0.07900000     100.402707       1.518356   101.921063     1.6487         1.0511        -1.0410
+CP-790-27    2026-12-08 OK            0.08150000      99.836864       0.614444   100.451309     0.6485         0.4905        -0.4882
+ZCB-36       2026-12-08 OK            0.07000000      53.405036       0.000000    53.405036     8.8085         2.6762        -2.6095
+STUB-800-30  2026-10-02 OK            0.07500000     101.450072       0.000000   101.450072     2.8465         1.0722        -1.0626
+STUB-800-30  2026-12-08 OK            0.07500000     101.362653       1.456522   102.819175     2.6710         1.0204        -1.0117
+PREM-1035-45 2026-12-08 OK            0.08800000     114.410086       0.657597   115.067683     8.7525         1.9888        -1.9723
+(console values are display-rounded; full published precision in out/results.csv)
+
+== 2/3 Adversarial inputs (every row must be REJECTED with a typed code; exit 3 expected) ==
+BondPrecision | term sheets=8 quotes=13 holidays=3 | priced=0 rejected=13 | 28.2 ms (incl. writing)
+bond         settle     status             yield      clean/100    accrued/100    dirty/100    mod.dur    dQ% y+shock    dQ% y-shock
+NO-SUCH-BOND 2026-12-08 REJECTED  UNKNOWN_BOND: no term sheet for bond_id 'NO-SUCH-BOND'
+CORP-710-29  2030-01-01 REJECTED  SETTLEMENT_OUT_OF_RANGE: settlement 2030-01-01 is not before maturity 2029-03-15
+CORP-710-29  2020-01-01 REJECTED  SETTLEMENT_OUT_OF_RANGE: settlement 2020-01-01 precedes issue 2024-03-15
+CORP-710-29  2026-13-45 REJECTED  INVALID_FIELD: settlement_date: '2026-13-45' is not an ISO date (yyyy-MM-dd)
+CORP-710-29  2026-12-08 REJECTED  INVALID_FIELD: quote_value: 'abc' is not a decimal number
+CORP-710-29  2026-12-08 REJECTED  INVALID_FIELD: clean price must be positive but was -5
+CORP-710-29  2026-12-08 REJECTED  YIELD_OUT_OF_DOMAIN: yield -2.5 gives non-positive 1 + y/f
+CORP-710-29  2026-12-08 REJECTED  PRICE_NOT_ATTAINABLE: clean price 1E+40 is above the price at the minimum supported yield -1.8
+CORP-710-29  2026-12-08 REJECTED  INVALID_DEMAND: demand_elasticity and base_quantity must be supplied together
+CORP-710-29  2026-12-08 REJECTED  INVALID_DEMAND: demand_elasticity must be >= 0 but was -1
+CORP-710-29  2026-12-08 REJECTED  INVALID_FIELD: quote_type: 'MID_PRICE' is not one of [YIELD, CLEAN_PRICE]
+CP-790-27    2027-04-11 REJECTED  AMBIGUOUS_SETTLEMENT: settlement 2027-04-11 lies between nominal coupon date 2027-04-10 and adjusted payment date 2027-04-12
+                        REJECTED  MALFORMED_ROW: expected 6 fields but found 3
+(console values are display-rounded; full published precision in out/adversarial/results.csv)
+
+== 3/3 Benchmark (seeded synthetic workload) ==
+== BondPrecision benchmark ==
+java=21.0.13.1 vm=OpenJDK 64-Bit Server VM os=Linux/amd64 cpus=12 maxHeapMiB=1950
+instruments=2000 seed=42 threads=12 rounds=3 shock=25bp clean_price_quote_share=0.20
+rows ok=1995 rejected=5 by code={AMBIGUOUS_SETTLEMENT=3, PRICE_NOT_ATTAINABLE=2} (random data legitimately produces some)
+latency YIELD quote (full valuation + 2 shock revaluations): n=1604 p50=489.8us p90=852.3us p99=1711.5us max=8891.2us
+latency CLEAN_PRICE quote (+ BigDecimal yield solve): n=391 p50=1526.0us p90=3373.8us p99=5853.9us max=13402.2us
+throughput threads=1 : median 1732.8 ms  -> 1154 req/s
+throughput threads=12 : median 471.0 ms  -> 4247 req/s  (speedup 3.68x)
+output sha256 threads=1 : 6d088e96051a3b62e7cfcf892bc0c0d56ff3d5cf7921a2c3773096b38262f68d
+output sha256 threads=12 : 6d088e96051a3b62e7cfcf892bc0c0d56ff3d5cf7921a2c3773096b38262f68d
+deterministic across thread counts: YES
+RELEASE GATE: documented one-command (docker build -t bondprecision . && docker run --rm bondprecision) exit=0 wall=30s; build layers cached from the 12:46 --no-cache verification of identical src/tests/pom (see docker-final-verification.txt for the 50-test in-image run)

@@ -1,0 +1,78 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.bondprecision:bondprecision >-------------------
+[INFO] Building BondPrecision 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24771 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ bondprecision ---
+[INFO] Deleting D:\Projects\yubi-challenge\target
+[INFO] 
+[INFO] --- enforcer:3.5.0:enforce (enforce-toolchain) @ bondprecision ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] Rule 2: org.apache.maven.enforcer.rules.RequirePluginVersions passed
+[INFO] Rule 3: org.apache.maven.enforcer.rules.dependency.DependencyConvergence passed
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ bondprecision ---
+[INFO] skip non existing resourceDirectory D:\Projects\yubi-challenge\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ bondprecision ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 29 source files with javac [debug release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ bondprecision ---
+[INFO] Copying 0 resource from tests\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ bondprecision ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 8 source files with javac [debug release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ bondprecision ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.bondprecision.cli.EndToEndTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.214 s -- in com.bondprecision.cli.EndToEndTest
+[INFO] Running com.bondprecision.convention.DayCountConventionTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in com.bondprecision.convention.DayCountConventionTest
+[INFO] Running com.bondprecision.demand.DemandTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.bondprecision.demand.DemandTest
+[INFO] Running com.bondprecision.engine.PricingEngineTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.679 s -- in com.bondprecision.engine.PricingEngineTest
+[INFO] Running com.bondprecision.pricing.PricingInvariantTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.072 s -- in com.bondprecision.pricing.PricingInvariantTest
+[INFO] Running com.bondprecision.pricing.PricingReferenceTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.bondprecision.pricing.PricingReferenceTest
+[INFO] Running com.bondprecision.schedule.ScheduleGeneratorTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.114 s -- in com.bondprecision.schedule.ScheduleGeneratorTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 50, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ bondprecision ---
+[INFO] Building jar: D:\Projects\yubi-challenge\target\bondprecision-1.0.0.jar
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ bondprecision ---
+[INFO] Including ch.obermuhlner:big-math:jar:2.3.2 in the shaded jar.
+[WARNING] big-math-2.3.2.jar, bondprecision-1.0.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Replacing D:\Projects\yubi-challenge\target\bondprecision.jar with D:\Projects\yubi-challenge\target\bondprecision-1.0.0-shaded.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  13.182 s
+[INFO] Finished at: 2026-12-06T12:53:57+05:30
+[INFO] ------------------------------------------------------------------------

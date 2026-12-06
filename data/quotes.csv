@@ -1,0 +1,13 @@
+# Market inputs. quote_type YIELD: decimal yield (ICMA, compounded at coupon frequency). CLEAN_PRICE: per 100 face.
+# demand_elasticity / base_quantity are ILLUSTRATIVE user assumptions, not calibrated investor behaviour.
+bond_id,settlement_date,quote_type,quote_value,demand_elasticity,base_quantity
+CORP-710-29,2026-12-08,YIELD,0.0725,1.8,5000000
+CORP-710-29,2026-12-08,CLEAN_PRICE,99.65,1.8,5000000
+GSEC-698-34,2026-12-08,YIELD,0.0671,0.6,20000000
+EURO-425-31,2026-12-08,CLEAN_PRICE,97.25,,
+NCD-815-28,2026-12-08,YIELD,0.0790,2.5,1000000
+CP-790-27,2026-12-08,YIELD,0.0815,3.0,2500000
+ZCB-36,2026-12-08,YIELD,0.0700,1.2,800000
+STUB-800-30,2026-10-02,YIELD,0.0750,1.5,1000000
+STUB-800-30,2026-12-08,YIELD,0.0750,1.5,1000000
+PREM-1035-45,2026-12-08,YIELD,0.0880,0.9,300000

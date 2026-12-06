@@ -1,0 +1,11 @@
+== BondPrecision benchmark ==
+java=21.0.13.1 vm=OpenJDK 64-Bit Server VM os=Windows 11/amd64 cpus=12 maxHeapMiB=4024
+instruments=20000 seed=42 threads=12 rounds=3 shock=25bp clean_price_quote_share=0.20
+rows ok=19923 rejected=77 by code={AMBIGUOUS_SETTLEMENT=51, PRICE_NOT_ATTAINABLE=26} (random data legitimately produces some)
+latency YIELD quote (full valuation + 2 shock revaluations): n=15930 p50=525.9us p90=1079.5us p99=2078.3us max=41976.2us
+latency CLEAN_PRICE quote (+ BigDecimal yield solve): n=3993 p50=1696.9us p90=3579.6us p99=7328.7us max=53003.0us
+throughput threads=1 : median 18868.3 ms  -> 1060 req/s
+throughput threads=12 : median 3933.9 ms  -> 5084 req/s  (speedup 4.80x)
+output sha256 threads=1 : bf67da644e86a4b7e5f96603af50d696459dd1775118f7e21d17bf0d019de69a
+output sha256 threads=12 : bf67da644e86a4b7e5f96603af50d696459dd1775118f7e21d17bf0d019de69a
+deterministic across thread counts: YES

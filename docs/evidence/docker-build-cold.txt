@@ -1,0 +1,410 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 947B 0.1s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/eclipse-temurin:21-jre
+#2 ...
+
+#3 [auth] library/maven:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#4 [auth] library/eclipse-temurin:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#5 [internal] load metadata for docker.io/library/maven:3.9.9-eclipse-temurin-21
+#5 DONE 4.8s
+
+#2 [internal] load metadata for docker.io/library/eclipse-temurin:21-jre
+#2 DONE 4.8s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 76B 0.0s done
+#6 DONE 0.1s
+
+#7 [stage-1 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#7 resolve docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7 0.1s done
+#7 ...
+
+#8 [internal] load build context
+#8 transferring context: 141.82kB 0.1s done
+#8 DONE 0.2s
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 resolve docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e 0.1s done
+#9 ...
+
+#7 [stage-1 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#7 DONE 0.5s
+
+#7 [stage-1 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#7 ...
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 DONE 0.7s
+
+#7 [stage-1 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#7 sha256:8b57624ddccb995b389eece328582f77c3eac860d97b85518ee91e4b44e4852d 0B / 2.46kB 0.3s
+#7 sha256:e47a06f485bbdbc76e9878afd041f0bf74d0384807c52c8973c09eb4f460ed9e 0B / 158B 0.2s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 0B / 53.23MB 0.2s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 0B / 20.14MB 0.2s
+#7 sha256:8b57624ddccb995b389eece328582f77c3eac860d97b85518ee91e4b44e4852d 2.46kB / 2.46kB 0.4s done
+#7 sha256:e47a06f485bbdbc76e9878afd041f0bf74d0384807c52c8973c09eb4f460ed9e 158B / 158B 0.7s done
+#7 sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264 0B / 407B 0.2s
+#7 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 0B / 42.17MB 0.2s
+#7 sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264 407B / 407B 0.8s done
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 1.05MB / 20.14MB 3.5s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 3.15MB / 53.23MB 3.8s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 2.10MB / 20.14MB 5.4s
+#7 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 1.05MB / 42.17MB 5.3s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 6.29MB / 53.23MB 6.6s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 3.15MB / 20.14MB 7.5s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 9.44MB / 53.23MB 10.1s
+#7 ...
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 sha256:ac08ec036c80487483481b8b4099c337b9f50c5a6fa61a916e0714fd6a25808b 153B / 153B 0.5s done
+#9 sha256:100a2f749ec88b1edeb1a262140d5ff15deb223ddb60db02b007fbd02e430c01 850B / 850B 0.7s done
+#9 sha256:903243de14d5324cd69215ac4e249070a8a95725e01db0e0a8a7a91e819842a2 2.10MB / 9.17MB 7.5s
+#9 ...
+
+#7 [stage-1 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 4.19MB / 20.14MB 10.2s
+#7 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 2.10MB / 42.17MB 10.4s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 5.24MB / 20.14MB 12.8s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 12.58MB / 53.23MB 14.1s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 6.29MB / 20.14MB 15.0s
+#7 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 4.19MB / 42.17MB 15.5s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 15.73MB / 53.23MB 17.3s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 7.34MB / 20.14MB 17.6s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 8.39MB / 20.14MB 19.7s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 18.87MB / 53.23MB 20.3s
+#7 ...
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 sha256:903243de14d5324cd69215ac4e249070a8a95725e01db0e0a8a7a91e819842a2 6.29MB / 9.17MB 17.7s
+#9 ...
+
+#7 [stage-1 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#7 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 5.24MB / 42.17MB 20.6s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 9.44MB / 20.14MB 21.6s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 22.02MB / 53.23MB 22.8s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 10.49MB / 20.14MB 23.4s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 11.53MB / 20.14MB 25.2s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 25.17MB / 53.23MB 25.7s
+#7 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 7.34MB / 42.17MB 25.7s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 12.58MB / 20.14MB 27.2s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 28.31MB / 53.23MB 28.5s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 13.63MB / 20.14MB 29.1s
+#7 ...
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 sha256:903243de14d5324cd69215ac4e249070a8a95725e01db0e0a8a7a91e819842a2 9.17MB / 9.17MB 23.2s done
+#9 sha256:52fd01a09145cd9d4a6b5a5e02abea836a1e0b59167645cb4945260b39389858 1.05MB / 22.54MB 4.8s
+#9 ...
+
+#7 [stage-1 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 14.68MB / 20.14MB 31.5s
+#7 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 8.39MB / 42.17MB 30.8s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 31.46MB / 53.23MB 31.7s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 15.73MB / 20.14MB 33.3s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 34.60MB / 53.23MB 34.4s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 16.78MB / 20.14MB 35.1s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 37.75MB / 53.23MB 36.0s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 17.83MB / 20.14MB 36.6s
+#7 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 10.49MB / 42.17MB 35.9s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 40.89MB / 53.23MB 37.5s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 18.87MB / 20.14MB 37.5s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 19.92MB / 20.14MB 38.6s
+#7 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 20.14MB / 20.14MB 38.7s done
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 44.04MB / 53.23MB 39.0s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 47.19MB / 53.23MB 40.4s
+#7 ...
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 sha256:52fd01a09145cd9d4a6b5a5e02abea836a1e0b59167645cb4945260b39389858 6.29MB / 22.54MB 15.2s
+#9 sha256:99f05f209f6fd19181ffd50612236193ad46991100ff9ffc79e5b5d7f15f0e06 2.28kB / 2.28kB 0.8s done
+#9 sha256:14ea0157e6cfd88563f52f3de2252f96d1de76755323a4e666dc06bfdc169362 157B / 157B 0.6s done
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 0B / 157.65MB 0.6s
+#9 ...
+
+#7 [stage-1 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#7 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 13.63MB / 42.17MB 40.5s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 50.33MB / 53.23MB 41.7s
+#7 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 53.23MB / 53.23MB 43.1s done
+#7 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 16.78MB / 42.17MB 44.4s
+#7 ...
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 sha256:52fd01a09145cd9d4a6b5a5e02abea836a1e0b59167645cb4945260b39389858 9.44MB / 22.54MB 22.7s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 7.34MB / 157.65MB 8.3s
+#9 sha256:380ab39b4f9f66f5491f1e6c6e1b00af781c9e67017d5194267c1eb1b1ea9d61 9.44MB / 22.95MB 5.4s
+#9 sha256:380ab39b4f9f66f5491f1e6c6e1b00af781c9e67017d5194267c1eb1b1ea9d61 11.53MB / 22.95MB 6.6s
+#9 sha256:380ab39b4f9f66f5491f1e6c6e1b00af781c9e67017d5194267c1eb1b1ea9d61 13.63MB / 22.95MB 7.5s
+#9 sha256:380ab39b4f9f66f5491f1e6c6e1b00af781c9e67017d5194267c1eb1b1ea9d61 15.73MB / 22.95MB 8.4s
+#9 sha256:52fd01a09145cd9d4a6b5a5e02abea836a1e0b59167645cb4945260b39389858 11.53MB / 22.54MB 26.4s
+#9 sha256:380ab39b4f9f66f5491f1e6c6e1b00af781c9e67017d5194267c1eb1b1ea9d61 17.83MB / 22.95MB 9.3s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 11.53MB / 157.65MB 13.4s
+#9 sha256:380ab39b4f9f66f5491f1e6c6e1b00af781c9e67017d5194267c1eb1b1ea9d61 19.92MB / 22.95MB 10.7s
+#9 sha256:380ab39b4f9f66f5491f1e6c6e1b00af781c9e67017d5194267c1eb1b1ea9d61 22.02MB / 22.95MB 12.9s
+#9 sha256:380ab39b4f9f66f5491f1e6c6e1b00af781c9e67017d5194267c1eb1b1ea9d61 22.95MB / 22.95MB 14.1s done
+#9 sha256:52fd01a09145cd9d4a6b5a5e02abea836a1e0b59167645cb4945260b39389858 12.58MB / 22.54MB 31.5s
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 0B / 29.72MB 0.2s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 13.63MB / 157.65MB 18.5s
+#9 ...
+
+#7 [stage-1 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#7 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 26.21MB / 42.17MB 57.9s
+#7 ...
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 2.10MB / 29.72MB 1.8s
+#9 sha256:52fd01a09145cd9d4a6b5a5e02abea836a1e0b59167645cb4945260b39389858 14.68MB / 22.54MB 33.9s
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 4.19MB / 29.72MB 3.5s
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 6.29MB / 29.72MB 4.8s
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 8.39MB / 29.72MB 5.7s
+#9 sha256:52fd01a09145cd9d4a6b5a5e02abea836a1e0b59167645cb4945260b39389858 16.78MB / 22.54MB 38.0s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 16.78MB / 157.65MB 23.6s
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 10.49MB / 29.72MB 6.8s
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 12.58MB / 29.72MB 7.8s
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 14.68MB / 29.72MB 9.2s
+#9 sha256:52fd01a09145cd9d4a6b5a5e02abea836a1e0b59167645cb4945260b39389858 18.87MB / 22.54MB 41.4s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 18.87MB / 157.65MB 28.7s
+#9 ...
+
+#7 [stage-1 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#7 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 35.65MB / 42.17MB 68.3s
+#7 ...
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 16.78MB / 29.72MB 12.9s
+#9 sha256:52fd01a09145cd9d4a6b5a5e02abea836a1e0b59167645cb4945260b39389858 20.97MB / 22.54MB 45.3s
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 18.87MB / 29.72MB 14.6s
+#9 sha256:52fd01a09145cd9d4a6b5a5e02abea836a1e0b59167645cb4945260b39389858 22.54MB / 22.54MB 47.1s done
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 20.97MB / 29.72MB 15.8s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 20.97MB / 157.65MB 33.8s
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 23.07MB / 29.72MB 17.3s
+#9 ...
+
+#7 [stage-1 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#7 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 42.17MB / 42.17MB 72.6s done
+#7 extracting sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 1.4s done
+#7 extracting sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264 0.0s done
+#7 DONE 75.4s
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 25.17MB / 29.72MB 18.3s
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 27.26MB / 29.72MB 19.1s
+#9 ...
+
+#7 [stage-1 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#7 extracting sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 0.6s done
+#7 extracting sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 1.0s done
+#7 extracting sha256:e47a06f485bbdbc76e9878afd041f0bf74d0384807c52c8973c09eb4f460ed9e 0.0s done
+#7 extracting sha256:8b57624ddccb995b389eece328582f77c3eac860d97b85518ee91e4b44e4852d 0.0s done
+#7 DONE 77.0s
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 ...
+
+#10 [stage-1 2/6] WORKDIR /app
+#10 DONE 0.3s
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 29.36MB / 29.72MB 19.8s
+#9 sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 29.72MB / 29.72MB 19.9s done
+#9 extracting sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a
+#9 ...
+
+#11 [stage-1 3/6] RUN useradd --system --uid 10001 bond && mkdir -p /app/out && chown bond /app/out
+#11 0.419 useradd warning: bond's uid 10001 is greater than SYS_UID_MAX 999
+#11 DONE 0.5s
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 extracting sha256:d9d352c11bbd3880007953ed6eec1cbace76898828f3434984a0ca60672fdf5a 0.8s done
+#9 extracting sha256:380ab39b4f9f66f5491f1e6c6e1b00af781c9e67017d5194267c1eb1b1ea9d61
+#9 extracting sha256:380ab39b4f9f66f5491f1e6c6e1b00af781c9e67017d5194267c1eb1b1ea9d61 0.6s done
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 26.21MB / 157.65MB 38.9s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 34.60MB / 157.65MB 42.3s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 42.99MB / 157.65MB 44.7s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 51.38MB / 157.65MB 46.8s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 59.77MB / 157.65MB 48.2s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 68.16MB / 157.65MB 50.0s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 76.55MB / 157.65MB 51.6s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 84.93MB / 157.65MB 53.6s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 93.32MB / 157.65MB 55.4s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 101.71MB / 157.65MB 57.0s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 110.10MB / 157.65MB 59.0s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 118.49MB / 157.65MB 60.6s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 127.93MB / 157.65MB 62.3s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 136.31MB / 157.65MB 64.2s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 144.70MB / 157.65MB 66.9s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 153.09MB / 157.65MB 69.2s
+#9 sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 157.65MB / 157.65MB 70.5s done
+#9 extracting sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de
+#9 extracting sha256:fdf9441e6dddb8defe5d23ab009dd1a3d91ad4f953b4d53d9e904e1adcae03de 1.8s done
+#9 extracting sha256:14ea0157e6cfd88563f52f3de2252f96d1de76755323a4e666dc06bfdc169362
+#9 extracting sha256:14ea0157e6cfd88563f52f3de2252f96d1de76755323a4e666dc06bfdc169362 0.0s done
+#9 extracting sha256:99f05f209f6fd19181ffd50612236193ad46991100ff9ffc79e5b5d7f15f0e06 0.0s done
+#9 extracting sha256:52fd01a09145cd9d4a6b5a5e02abea836a1e0b59167645cb4945260b39389858
+#9 extracting sha256:52fd01a09145cd9d4a6b5a5e02abea836a1e0b59167645cb4945260b39389858 0.7s done
+#9 DONE 113.8s
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 extracting sha256:903243de14d5324cd69215ac4e249070a8a95725e01db0e0a8a7a91e819842a2 0.1s done
+#9 extracting sha256:100a2f749ec88b1edeb1a262140d5ff15deb223ddb60db02b007fbd02e430c01 0.0s done
+#9 DONE 113.9s
+
+#9 [build 1/8] FROM docker.io/library/maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+#9 extracting sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 0.0s done
+#9 extracting sha256:ac08ec036c80487483481b8b4099c337b9f50c5a6fa61a916e0714fd6a25808b 0.0s done
+#9 DONE 113.9s
+
+#12 [build 2/8] WORKDIR /app
+#12 DONE 0.5s
+
+#13 [build 3/8] COPY pom.xml .
+#13 DONE 0.1s
+
+#14 [build 4/8] RUN mvn -B -q org.apache.maven.plugins:maven-dependency-plugin:3.8.1:go-offline
+#14 DONE 66.3s
+
+#15 [build 5/8] COPY src ./src
+#15 DONE 0.1s
+
+#16 [build 6/8] COPY tests ./tests
+#16 DONE 0.1s
+
+#17 [build 7/8] COPY data ./data
+#17 DONE 0.1s
+
+#18 [build 8/8] RUN mvn -B package
+#18 1.472 [INFO] Scanning for projects...
+#18 1.542 [INFO] 
+#18 1.542 [INFO] ------------------< com.bondprecision:bondprecision >-------------------
+#18 1.542 [INFO] Building BondPrecision 1.0.0
+#18 1.542 [INFO]   from pom.xml
+#18 1.543 [INFO] --------------------------------[ jar ]---------------------------------
+#18 1.742 [INFO] 
+#18 1.742 [INFO] --- enforcer:3.5.0:enforce (enforce-toolchain) @ bondprecision ---
+#18 2.012 [INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+#18 2.012 [INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+#18 2.023 [INFO] Rule 2: org.apache.maven.enforcer.rules.RequirePluginVersions passed
+#18 2.028 [INFO] Rule 3: org.apache.maven.enforcer.rules.dependency.DependencyConvergence passed
+#18 2.028 [INFO] 
+#18 2.028 [INFO] --- resources:3.4.0:resources (default-resources) @ bondprecision ---
+#18 2.154 [INFO] skip non existing resourceDirectory /app/src/main/resources
+#18 2.154 [INFO] 
+#18 2.154 [INFO] --- compiler:3.14.1:compile (default-compile) @ bondprecision ---
+#18 2.310 [INFO] Recompiling the module because of changed source code.
+#18 2.323 [INFO] Compiling 29 source files with javac [debug release 21] to target/classes
+#18 3.751 [INFO] 
+#18 3.751 [INFO] --- resources:3.4.0:testResources (default-testResources) @ bondprecision ---
+#18 3.760 [INFO] Copying 0 resource from tests/resources to target/test-classes
+#18 3.761 [INFO] 
+#18 3.761 [INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ bondprecision ---
+#18 3.773 [INFO] Recompiling the module because of changed dependency.
+#18 3.774 [INFO] Compiling 8 source files with javac [debug release 21] to target/test-classes
+#18 4.297 [INFO] 
+#18 4.297 [INFO] --- surefire:3.5.2:test (default-test) @ bondprecision ---
+#18 4.465 [INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+#18 4.666 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.2/surefire-junit-platform-3.5.2.pom
+#18 5.419 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.2/surefire-junit-platform-3.5.2.pom (5.7 kB at 7.5 kB/s)
+#18 5.432 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.5.2/surefire-providers-3.5.2.pom
+#18 5.551 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.5.2/surefire-providers-3.5.2.pom (2.6 kB at 22 kB/s)
+#18 5.581 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.2/common-java5-3.5.2.pom
+#18 5.724 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.2/common-java5-3.5.2.pom (2.8 kB at 19 kB/s)
+#18 5.743 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.pom
+#18 5.862 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.pom (3.2 kB at 27 kB/s)
+#18 5.876 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.pom
+#18 5.954 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.pom (1.7 kB at 22 kB/s)
+#18 5.958 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.pom
+#18 6.047 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.pom (2.8 kB at 32 kB/s)
+#18 6.055 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.9.3/junit-platform-launcher-1.9.3.pom
+#18 6.149 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.9.3/junit-platform-launcher-1.9.3.pom (3.0 kB at 32 kB/s)
+#18 6.166 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.2/surefire-junit-platform-3.5.2.jar
+#18 6.284 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.2/surefire-junit-platform-3.5.2.jar (27 kB at 232 kB/s)
+#18 6.286 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.2/common-java5-3.5.2.jar
+#18 6.287 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.jar
+#18 6.287 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar
+#18 6.288 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.jar
+#18 6.296 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.9.3/junit-platform-launcher-1.9.3.jar
+#18 6.400 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.2/common-java5-3.5.2.jar (18 kB at 153 kB/s)
+#18 6.679 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar (7.7 kB at 20 kB/s)
+#18 6.730 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.jar (103 kB at 232 kB/s)
+#18 6.764 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.9.3/junit-platform-launcher-1.9.3.jar (169 kB at 356 kB/s)
+#18 6.776 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.jar (189 kB at 385 kB/s)
+#18 6.791 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.10.2/junit-platform-launcher-1.10.2.pom
+#18 6.896 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.10.2/junit-platform-launcher-1.10.2.pom (3.0 kB at 29 kB/s)
+#18 6.910 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.10.2/junit-platform-launcher-1.10.2.jar
+#18 7.108 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.10.2/junit-platform-launcher-1.10.2.jar (184 kB at 928 kB/s)
+#18 7.123 [INFO] 
+#18 7.123 [INFO] -------------------------------------------------------
+#18 7.123 [INFO]  T E S T S
+#18 7.123 [INFO] -------------------------------------------------------
+#18 7.613 [INFO] Running com.bondprecision.cli.EndToEndTest
+#18 7.902 [INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.280 s -- in com.bondprecision.cli.EndToEndTest
+#18 7.903 [INFO] Running com.bondprecision.convention.DayCountConventionTest
+#18 7.977 [INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.071 s -- in com.bondprecision.convention.DayCountConventionTest
+#18 7.977 [INFO] Running com.bondprecision.engine.PricingEngineTest
+#18 13.38 [INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.398 s -- in com.bondprecision.engine.PricingEngineTest
+#18 13.38 [INFO] Running com.bondprecision.demand.DemandTest
+#18 13.39 [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.bondprecision.demand.DemandTest
+#18 13.39 [INFO] Running com.bondprecision.schedule.ScheduleGeneratorTest
+#18 13.47 [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.083 s -- in com.bondprecision.schedule.ScheduleGeneratorTest
+#18 13.47 [INFO] Running com.bondprecision.pricing.PricingReferenceTest
+#18 13.50 [INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in com.bondprecision.pricing.PricingReferenceTest
+#18 13.50 [INFO] Running com.bondprecision.pricing.PricingInvariantTest
+#18 14.55 [INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.046 s -- in com.bondprecision.pricing.PricingInvariantTest
+#18 14.60 [INFO] 
+#18 14.60 [INFO] Results:
+#18 14.60 [INFO] 
+#18 14.60 [INFO] Tests run: 49, Failures: 0, Errors: 0, Skipped: 0
+#18 14.60 [INFO] 
+#18 14.61 [INFO] 
+#18 14.61 [INFO] --- jar:3.4.2:jar (default-jar) @ bondprecision ---
+#18 14.92 [INFO] Building jar: /app/target/bondprecision-1.0.0.jar
+#18 15.02 [INFO] 
+#18 15.02 [INFO] --- shade:3.6.0:shade (default) @ bondprecision ---
+#18 15.12 [INFO] Including ch.obermuhlner:big-math:jar:2.3.2 in the shaded jar.
+#18 15.15 [WARNING] big-math-2.3.2.jar, bondprecision-1.0.0.jar define 1 overlapping resource: 
+#18 15.15 [WARNING]   - META-INF/MANIFEST.MF
+#18 15.15 [WARNING] maven-shade-plugin has detected that some files are
+#18 15.15 [WARNING] present in two or more JARs. When this happens, only one
+#18 15.15 [WARNING] single version of the file is copied to the uber jar.
+#18 15.15 [WARNING] Usually this is not harmful and you can skip these warnings,
+#18 15.15 [WARNING] otherwise try to manually exclude artifacts based on
+#18 15.15 [WARNING] mvn dependency:tree -Ddetail=true and the above output.
+#18 15.15 [WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+#18 15.15 [INFO] Replacing /app/target/bondprecision.jar with /app/target/bondprecision-1.0.0-shaded.jar
+#18 15.15 [INFO] ------------------------------------------------------------------------
+#18 15.15 [INFO] BUILD SUCCESS
+#18 15.15 [INFO] ------------------------------------------------------------------------
+#18 15.15 [INFO] Total time:  13.709 s
+#18 15.15 [INFO] Finished at: 2026-12-06T06:58:26Z
+#18 15.15 [INFO] ------------------------------------------------------------------------
+#18 DONE 15.2s
+
+#19 [stage-1 4/6] COPY --from=build /app/target/bondprecision.jar /app/bondprecision.jar
+#19 DONE 0.1s
+
+#20 [stage-1 5/6] COPY --from=build /app/data /app/data
+#20 DONE 0.1s
+
+#21 [stage-1 6/6] COPY scripts/run-all.sh /app/run-all.sh
+#21 DONE 0.1s
+
+#22 exporting to image
+#22 exporting layers
+#22 exporting layers 0.4s done
+#22 exporting manifest sha256:62047d580e57585e8676a40a3a81699beabb4a055852a92a488b848628bdfa6f 0.0s done
+#22 exporting config sha256:ceded75a72d28a7bff75236ae03049dd739a268ca3114e878f99a543f20b6f19 0.0s done
+#22 exporting attestation manifest sha256:d21ace5b51b810315e82447ae5e016e4276b2b3e0bd5f668d04c97660661f4be 0.0s done
+#22 exporting manifest list sha256:80c3d243e1dbfe296cbe967600157cc795a8c97b27d2a9746e5c684956de2ca2 0.0s done
+#22 naming to docker.io/library/bondprecision:latest
+#22 naming to docker.io/library/bondprecision:latest done
+#22 unpacking to docker.io/library/bondprecision:latest
+#22 unpacking to docker.io/library/bondprecision:latest 3.2s done
+#22 DONE 3.9s
+BUILD exit=0 elapsed=207s (OBSERVED fully cold build of the PRE-OPTIMIZATION Dockerfile with the go-offline layer: includes base-image pulls, Maven Central downloads, compile, 49 tests. Build only, no container run.)

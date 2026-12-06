@@ -1,0 +1,37 @@
+# Build output and generated artefacts
+target/
+out/
+*.class
+*.jar
+*.war
+dependency-reduced-pom.xml
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+.DS_Store
+Thumbs.db
+
+# Temporary and log files
+*.tmp
+*.swp
+*.log
+__pycache__/
+*.pyc
+
+# Credentials and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+credentials*.json
+settings.xml
+
+# IDE extension artefacts (not part of the submission)
+.github/modernize/

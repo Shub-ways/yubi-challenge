@@ -1,0 +1,48 @@
+== BondPrecision benchmark ==
+java=21.0.13.1 vm=OpenJDK 64-Bit Server VM os=Windows 11/amd64 cpus=12 maxHeapMiB=4024
+instruments=5000 seed=7 threads=2 rounds=3 shock=25bp clean_price_quote_share=0.20
+rows ok=4983 rejected=17 by code={AMBIGUOUS_SETTLEMENT=10, PRICE_NOT_ATTAINABLE=7} (random data legitimately produces some)
+latency YIELD quote (full valuation + 2 shock revaluations): n=3986 p50=490.3us p90=885.3us p99=1648.1us max=29851.3us
+latency CLEAN_PRICE quote (+ BigDecimal yield solve): n=997 p50=1534.0us p90=2824.9us p99=5657.3us max=31336.6us
+throughput threads=1 : median 4235.0 ms  -> 1181 req/s
+throughput threads=2 : median 2361.8 ms  -> 2117 req/s  (speedup 1.79x)
+output sha256 threads=1 : 61a603c15f5d72bc0f3dbcd0dd996a27735518ba784ffe6a10422e1405c80d16
+output sha256 threads=2 : 61a603c15f5d72bc0f3dbcd0dd996a27735518ba784ffe6a10422e1405c80d16
+deterministic across thread counts: YES
+---
+== BondPrecision benchmark ==
+java=21.0.13.1 vm=OpenJDK 64-Bit Server VM os=Windows 11/amd64 cpus=12 maxHeapMiB=4024
+instruments=5000 seed=7 threads=4 rounds=3 shock=25bp clean_price_quote_share=0.20
+rows ok=4983 rejected=17 by code={AMBIGUOUS_SETTLEMENT=10, PRICE_NOT_ATTAINABLE=7} (random data legitimately produces some)
+latency YIELD quote (full valuation + 2 shock revaluations): n=3986 p50=492.4us p90=852.5us p99=1552.3us max=27156.9us
+latency CLEAN_PRICE quote (+ BigDecimal yield solve): n=997 p50=1544.2us p90=2686.8us p99=5544.6us max=29141.6us
+throughput threads=1 : median 4263.5 ms  -> 1173 req/s
+throughput threads=4 : median 1683.2 ms  -> 2971 req/s  (speedup 2.53x)
+output sha256 threads=1 : 61a603c15f5d72bc0f3dbcd0dd996a27735518ba784ffe6a10422e1405c80d16
+output sha256 threads=4 : 61a603c15f5d72bc0f3dbcd0dd996a27735518ba784ffe6a10422e1405c80d16
+deterministic across thread counts: YES
+---
+== BondPrecision benchmark ==
+java=21.0.13.1 vm=OpenJDK 64-Bit Server VM os=Windows 11/amd64 cpus=12 maxHeapMiB=4024
+instruments=5000 seed=7 threads=8 rounds=3 shock=25bp clean_price_quote_share=0.20
+rows ok=4983 rejected=17 by code={AMBIGUOUS_SETTLEMENT=10, PRICE_NOT_ATTAINABLE=7} (random data legitimately produces some)
+latency YIELD quote (full valuation + 2 shock revaluations): n=3986 p50=520.0us p90=1013.5us p99=1848.7us max=7509.9us
+latency CLEAN_PRICE quote (+ BigDecimal yield solve): n=997 p50=1637.9us p90=3240.6us p99=6355.0us max=21461.9us
+throughput threads=1 : median 4314.7 ms  -> 1159 req/s
+throughput threads=8 : median 1103.0 ms  -> 4533 req/s  (speedup 3.91x)
+output sha256 threads=1 : 61a603c15f5d72bc0f3dbcd0dd996a27735518ba784ffe6a10422e1405c80d16
+output sha256 threads=8 : 61a603c15f5d72bc0f3dbcd0dd996a27735518ba784ffe6a10422e1405c80d16
+deterministic across thread counts: YES
+---
+== BondPrecision benchmark ==
+java=21.0.13.1 vm=OpenJDK 64-Bit Server VM os=Windows 11/amd64 cpus=12 maxHeapMiB=4024
+instruments=5000 seed=7 threads=12 rounds=3 shock=25bp clean_price_quote_share=0.20
+rows ok=4983 rejected=17 by code={AMBIGUOUS_SETTLEMENT=10, PRICE_NOT_ATTAINABLE=7} (random data legitimately produces some)
+latency YIELD quote (full valuation + 2 shock revaluations): n=3986 p50=511.1us p90=1028.0us p99=2148.0us max=21076.7us
+latency CLEAN_PRICE quote (+ BigDecimal yield solve): n=997 p50=1593.0us p90=3337.6us p99=6578.4us max=24188.5us
+throughput threads=1 : median 4060.4 ms  -> 1231 req/s
+throughput threads=12 : median 1053.2 ms  -> 4747 req/s  (speedup 3.86x)
+output sha256 threads=1 : 61a603c15f5d72bc0f3dbcd0dd996a27735518ba784ffe6a10422e1405c80d16
+output sha256 threads=12 : 61a603c15f5d72bc0f3dbcd0dd996a27735518ba784ffe6a10422e1405c80d16
+deterministic across thread counts: YES
+---

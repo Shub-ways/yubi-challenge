@@ -1,0 +1,2 @@
+rows by outcome: {'AMBIGUOUS_SETTLEMENT': 484, 'OK': 199308, 'PRICE_NOT_ATTAINABLE': 208}
+total=200000 inconsistent=0

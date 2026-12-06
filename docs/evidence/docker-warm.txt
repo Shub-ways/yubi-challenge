@@ -1,0 +1,47 @@
+sha256:a4555b6d6e26d61f4a7250655c7bfca6c1c168b815d31fb5e22cbcd5fd5301f2
+== 1/3 Sample pricing (data/bonds.csv x data/quotes.csv) ==
+BondPrecision | term sheets=8 quotes=10 holidays=3 | priced=10 rejected=0 | 202.6 ms
+bond         settle     status             yield      clean/100    accrued/100    dirty/100    mod.dur    dQ% y+shock    dQ% y-shock
+CORP-710-29  2026-12-08 OK            0.07250000      99.675706       1.647514   101.323220     2.0285         0.9316        -0.9242
+CORP-710-29  2026-12-08 OK            0.07262509      99.650000       1.647514   101.297514     2.0283         0.9315        -0.9242
+GSEC-698-34  2026-12-08 OK            0.06710000     101.563346       2.481778   104.045124     5.7341         0.8835        -0.8788
+EURO-425-31  2026-12-08 OK            0.04885164      97.250000       0.094444    97.344444     4.3667              -              -
+NCD-815-28   2026-12-08 OK            0.07900000     100.402707       1.518356   101.921063     1.6487         1.0511        -1.0410
+CP-790-27    2026-12-08 OK            0.08150000      99.836864       0.614444   100.451309     0.6485         0.4905        -0.4882
+ZCB-36       2026-12-08 OK            0.07000000      53.405036       0.000000    53.405036     8.8085         2.6762        -2.6095
+STUB-800-30  2026-10-02 OK            0.07500000     101.450072       0.000000   101.450072     2.8465         1.0722        -1.0626
+STUB-800-30  2026-12-08 OK            0.07500000     101.362653       1.456522   102.819175     2.6710         1.0204        -1.0117
+PREM-1035-45 2026-12-08 OK            0.08800000     114.410086       0.657597   115.067683     8.7525         1.9888        -1.9723
+(console values are display-rounded; full published precision in out/results.csv)
+
+== 2/3 Adversarial inputs (every row must be REJECTED with a typed code; exit 3 expected) ==
+BondPrecision | term sheets=8 quotes=13 holidays=3 | priced=0 rejected=13 | 62.1 ms
+bond         settle     status             yield      clean/100    accrued/100    dirty/100    mod.dur    dQ% y+shock    dQ% y-shock
+NO-SUCH-BOND 2026-12-08 REJECTED  UNKNOWN_BOND: no term sheet for bond_id 'NO-SUCH-BOND'
+CORP-710-29  2030-01-01 REJECTED  SETTLEMENT_OUT_OF_RANGE: settlement 2030-01-01 is not before maturity 2029-03-15
+CORP-710-29  2020-01-01 REJECTED  SETTLEMENT_OUT_OF_RANGE: settlement 2020-01-01 precedes issue 2024-03-15
+CORP-710-29  2026-13-45 REJECTED  INVALID_FIELD: settlement_date: '2026-13-45' is not an ISO date (yyyy-MM-dd)
+CORP-710-29  2026-12-08 REJECTED  INVALID_FIELD: quote_value: 'abc' is not a decimal number
+CORP-710-29  2026-12-08 REJECTED  INVALID_FIELD: clean price must be positive but was -5
+CORP-710-29  2026-12-08 REJECTED  YIELD_OUT_OF_DOMAIN: yield -2.5 gives non-positive 1 + y/f
+CORP-710-29  2026-12-08 REJECTED  PRICE_NOT_ATTAINABLE: clean price 1E+40 is above the price at the minimum supported yield -1.8
+CORP-710-29  2026-12-08 REJECTED  INVALID_DEMAND: demand_elasticity and base_quantity must be supplied together
+CORP-710-29  2026-12-08 REJECTED  INVALID_DEMAND: demand_elasticity must be >= 0 but was -1
+CORP-710-29  2026-12-08 REJECTED  INVALID_FIELD: quote_type: 'MID_PRICE' is not one of [YIELD, CLEAN_PRICE]
+CP-790-27    2027-04-11 REJECTED  AMBIGUOUS_SETTLEMENT: settlement 2027-04-11 lies between nominal coupon date 2027-04-10 and adjusted payment date 2027-04-12
+                        REJECTED  MALFORMED_ROW: expected 6 fields but found 3
+(console values are display-rounded; full published precision in out/adversarial/results.csv)
+
+== 3/3 Benchmark (seeded synthetic workload) ==
+== BondPrecision benchmark ==
+java=21.0.13.1 vm=OpenJDK 64-Bit Server VM os=Linux/amd64 cpus=12 maxHeapMiB=1950
+instruments=2000 seed=42 threads=12 rounds=3 shock=25bp clean_price_quote_share=0.20
+rows ok=1995 rejected=5 by code={AMBIGUOUS_SETTLEMENT=3, PRICE_NOT_ATTAINABLE=2} (random data legitimately produces some)
+latency YIELD quote (full valuation + 2 shock revaluations): n=1604 p50=542.9us p90=1039.9us p99=1899.9us max=5100.3us
+latency CLEAN_PRICE quote (+ BigDecimal yield solve): n=391 p50=1734.2us p90=3973.9us p99=7398.1us max=15260.9us
+throughput threads=1 : median 1819.1 ms  -> 1099 req/s
+throughput threads=12 : median 523.4 ms  -> 3821 req/s  (speedup 3.48x)
+output sha256 threads=1 : 6d088e96051a3b62e7cfcf892bc0c0d56ff3d5cf7921a2c3773096b38262f68d
+output sha256 threads=12 : 6d088e96051a3b62e7cfcf892bc0c0d56ff3d5cf7921a2c3773096b38262f68d
+deterministic across thread counts: YES
+WARM: cached build=1610ms, run=17830ms, exit=0
