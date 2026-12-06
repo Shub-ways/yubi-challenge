@@ -1,8 +1,9 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine (BondPrecision)
 **Candidate Name:** Shubham Kumar
 **Institution & Roll Identifier:** VIT Bhopal University | 23BAI10755
-**GitHub Repository Link:** REPO_URL
-**Target Commit Hash:** COMMIT_SHA
+**GitHub Repository Link:** https://github.com/Shub-ways/yubi-challenge
+**Target Commit Hash:** 989e8783b2347bb90fba461c9a24a14f5ca07134
+The final frozen evaluation SHA is provided in the campus submission form. The subsequent metadata commit preserves the referenced implementation.
 
 ## 1. Problem Definition
 
@@ -61,7 +62,7 @@ Environment: 12 logical CPUs, JDK 21.0.13, Docker 29.9.3, wall-clock harness (no
 
 ## 7. Trade-Off Analysis & Scalability Limits
 
-- **Bottleneck:** 40-digit arithmetic (price quotes cost about 3× more); cash-flow output dominates at scale.
+- **Bottleneck:** 40-digit arithmetic (price quotes cost about 3× more); large cash-flow output is a suspected I/O bottleneck at scale.
 - **Remediation at 10×:**
   - Shard by bond across workers.
   - Cache `PricingContext`.
@@ -71,7 +72,7 @@ Environment: 12 logical CPUs, JDK 21.0.13, Docker 29.9.3, wall-clock harness (no
 
 ## 8. AI Assistance Audit Log (Mandatory)
 
-**Tools:** Claude (Opus 5.5) via Claude Code for code, tests, verification and documentation; ChatGPT for architecture and release review. The candidate reviewed everything. Details: `docs/AI_AUDIT_LOG.md`.
+**Tools:** Claude (Opus 5.5) via Claude Code for implementation, testing, debugging, benchmarking and documentation; ChatGPT for requirements analysis, architecture selection, financial logic review, adversarial testing strategy and release acceptance review. Details: `docs/AI_AUDIT_LOG.md`.
 
 - **Short-stub timing:** the AI's `w = DC(settle,next)/DC(prev,next)` with prev = issue gives a full period at issuance. Fixed by using the nominal reference period. Regression test: w = 59/181.
 - **Tolerances:** 1e-18 and 1e-20 round trips were asserted against outputs published at 9–12 decimal places. Fixed by splitting internal-precision tests from published-rounding tests.
